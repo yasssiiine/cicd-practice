@@ -9,7 +9,7 @@ test('GET /health returns ok', async () => {
     const res = await fetch(`http://localhost:${port}/health`);
     const body = await res.json();
     assert.strictEqual(res.status, 200);
-    assert.strictEqual(body.status, 'broken');
+    assert.strictEqual(body.status, 'ok');
   } finally {
     server.close();
   }
